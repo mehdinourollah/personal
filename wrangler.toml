@@ -1,0 +1,14 @@
+# wrangler.toml
+name = "mehdinourollah-portfolio"
+main = "./.output/server/index.mjs"
+compatibility_date = "2025-04-01"
+compatibility_flags = ["nodejs_compat"]
+
+routes = [
+  { pattern = "mehdinourollah.com", custom_domain = true },
+  { pattern = "www.mehdinourollah.com", custom_domain = true }
+]
+
+[assets]
+binding = "ASSETS"
+directory = "./.output/public"
